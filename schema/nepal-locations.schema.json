@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/anilkumarthakur60/nepal-administrative-divisions-json/main/schema/nepal-locations.schema.json",
   "title": "Nepal Administrative Divisions",
-  "description": "Hierarchical dataset of Nepal's provinces, districts, municipalities (local levels), and wards.",
+  "description": "Bilingual (English and Nepali) hierarchical dataset of Nepal's provinces, districts, municipalities (local levels), and wards.",
   "type": "array",
   "minItems": 7,
   "maxItems": 7,
@@ -12,12 +12,17 @@
   "$defs": {
     "province": {
       "type": "object",
-      "required": ["name", "districts"],
+      "required": ["name", "name_np", "districts"],
       "additionalProperties": false,
       "properties": {
         "name": {
           "type": "string",
           "minLength": 1
+        },
+        "name_np": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "[\\u0900-\\u097F]"
         },
         "districts": {
           "type": "array",
@@ -30,12 +35,17 @@
     },
     "district": {
       "type": "object",
-      "required": ["name", "municipalities"],
+      "required": ["name", "name_np", "municipalities"],
       "additionalProperties": false,
       "properties": {
         "name": {
           "type": "string",
           "minLength": 1
+        },
+        "name_np": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "[\\u0900-\\u097F]"
         },
         "municipalities": {
           "type": "array",
@@ -48,12 +58,17 @@
     },
     "municipality": {
       "type": "object",
-      "required": ["name", "wards"],
+      "required": ["name", "name_np", "wards"],
       "additionalProperties": false,
       "properties": {
         "name": {
           "type": "string",
           "minLength": 1
+        },
+        "name_np": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "[\\u0900-\\u097F]"
         },
         "wards": {
           "type": "array",

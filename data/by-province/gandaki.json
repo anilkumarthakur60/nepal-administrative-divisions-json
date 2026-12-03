@@ -1,11 +1,14 @@
 {
   "name": "Gandaki Province",
+  "name_np": "गण्डकी प्रदेश",
   "districts": [
     {
       "name": "Baglung",
+      "name_np": "बागलुङ",
       "municipalities": [
         {
           "name": "Baglung Municipality",
+          "name_np": "बागलुङ नगरपालिका",
           "wards": [
             1,
             2,
@@ -25,6 +28,7 @@
         },
         {
           "name": "Dhorpatan Municipality",
+          "name_np": "ढोरपाटन नगरपालिका",
           "wards": [
             1,
             2,
@@ -39,6 +43,7 @@
         },
         {
           "name": "Galkot Municipality",
+          "name_np": "गल्कोट नगरपालिका",
           "wards": [
             1,
             2,
@@ -55,6 +60,7 @@
         },
         {
           "name": "Jaimuni Municipality",
+          "name_np": "जैमूनी नगरपालिका",
           "wards": [
             1,
             2,
@@ -70,6 +76,7 @@
         },
         {
           "name": "Bareng Rural Municipality",
+          "name_np": "वरेङ गाउँपालिका",
           "wards": [
             1,
             2,
@@ -80,6 +87,7 @@
         },
         {
           "name": "Khathekhola Rural Municipality",
+          "name_np": "काठेखोला गाउँपालिका",
           "wards": [
             1,
             2,
@@ -93,6 +101,7 @@
         },
         {
           "name": "Taman Khola Rural Municipality",
+          "name_np": "तमानखोला गाउँपालिका",
           "wards": [
             1,
             2,
@@ -104,6 +113,7 @@
         },
         {
           "name": "Tara Khola Rural Municipality",
+          "name_np": "ताराखोला गाउँपालिका",
           "wards": [
             1,
             2,
@@ -114,6 +124,7 @@
         },
         {
           "name": "Nishi Khola Rural Municipality",
+          "name_np": "निसीखोला गाउँपालिका",
           "wards": [
             1,
             2,
@@ -126,6 +137,7 @@
         },
         {
           "name": "Badigad Rural Municipality",
+          "name_np": "वडिगाड गाउँपालिका",
           "wards": [
             1,
             2,
@@ -143,9 +155,11 @@
     },
     {
       "name": "Gorkha",
+      "name_np": "गोरखा",
       "municipalities": [
         {
           "name": "Gorkha Municipality",
+          "name_np": "गोरखा नगरपालिका",
           "wards": [
             1,
             2,
@@ -165,6 +179,7 @@
         },
         {
           "name": "Palungtar Municipality",
+          "name_np": "पालुङटार नगरपालिका",
           "wards": [
             1,
             2,
@@ -180,6 +195,7 @@
         },
         {
           "name": "Sulikot Rural Municipality",
+          "name_np": "बारपाक सुलिकोट गाउँपालिका",
           "wards": [
             1,
             2,
@@ -193,6 +209,7 @@
         },
         {
           "name": "Siranchowk Rural Municipality",
+          "name_np": "सिरानचोक गाउँपालिका",
           "wards": [
             1,
             2,
@@ -206,6 +223,7 @@
         },
         {
           "name": "Ajirkot Rural Municipality",
+          "name_np": "अजिरकोट गाउँपालिका",
           "wards": [
             1,
             2,
@@ -216,6 +234,7 @@
         },
         {
           "name": "Chumnubri Rural Municipality",
+          "name_np": "चुमनुव्री गाउँपालिका",
           "wards": [
             1,
             2,
@@ -228,6 +247,7 @@
         },
         {
           "name": "Dharche Rural Municipality",
+          "name_np": "धार्चे गाउँपालिका",
           "wards": [
             1,
             2,
@@ -240,6 +260,7 @@
         },
         {
           "name": "Bhimsen Thapa Rural Municipality",
+          "name_np": "भिमसेनथापा गाउँपालिका",
           "wards": [
             1,
             2,
@@ -253,6 +274,7 @@
         },
         {
           "name": "Sahid Lakhan Rural Municipality",
+          "name_np": "शहिद लखन गाउँपालिका",
           "wards": [
             1,
             2,
@@ -267,6 +289,7 @@
         },
         {
           "name": "Aarughat Rural Municipality",
+          "name_np": "आरूघाट गाउँपालिका",
           "wards": [
             1,
             2,
@@ -282,6 +305,7 @@
         },
         {
           "name": "Gandaki Rural Municipality",
+          "name_np": "गण्डकी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -297,9 +321,11 @@
     },
     {
       "name": "Kaski",
+      "name_np": "कास्की",
       "municipalities": [
         {
           "name": "Pokhara Metropolitan City",
+          "name_np": "पोखरा महानगरपालिका",
           "wards": [
             1,
             2,
@@ -338,6 +364,7 @@
         },
         {
           "name": "Annapurna Rural Municipality",
+          "name_np": "अन्नपूर्ण गाउँपालिका",
           "wards": [
             1,
             2,
@@ -354,6 +381,7 @@
         },
         {
           "name": "Machhapuchchhre Rural Municipality",
+          "name_np": "माछापुच्छ्रे गाउँपालिका",
           "wards": [
             1,
             2,
@@ -368,6 +396,7 @@
         },
         {
           "name": "Madi Rural Municipality",
+          "name_np": "मादी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -385,6 +414,7 @@
         },
         {
           "name": "Rupa Rural Municipality",
+          "name_np": "रूपा गाउँपालिका",
           "wards": [
             1,
             2,
@@ -399,9 +429,11 @@
     },
     {
       "name": "Lamjung",
+      "name_np": "लमजुङ",
       "municipalities": [
         {
           "name": "Besisahar Municipality",
+          "name_np": "बेसीशहर नगरपालिका",
           "wards": [
             1,
             2,
@@ -418,6 +450,7 @@
         },
         {
           "name": "Madhya Nepal Municipality",
+          "name_np": "मध्यनेपाल नगरपालिका",
           "wards": [
             1,
             2,
@@ -433,6 +466,7 @@
         },
         {
           "name": "Rainas Municipality",
+          "name_np": "राइनास नगरपालिका",
           "wards": [
             1,
             2,
@@ -448,6 +482,7 @@
         },
         {
           "name": "Sundarbazar Municipality",
+          "name_np": "सुन्दरबजार नगरपालिका",
           "wards": [
             1,
             2,
@@ -464,6 +499,7 @@
         },
         {
           "name": "Dordi Rural Municipality",
+          "name_np": "दोर्दी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -478,6 +514,7 @@
         },
         {
           "name": "Dudhpokhari Rural Municipality",
+          "name_np": "दूधपोखरी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -489,6 +526,7 @@
         },
         {
           "name": "Kwhlosothar Rural Municipality",
+          "name_np": "क्व्होलासोथार गाउँपालिका",
           "wards": [
             1,
             2,
@@ -503,6 +541,7 @@
         },
         {
           "name": "Marsyangdi Rural Municipality",
+          "name_np": "मर्स्याङदी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -519,9 +558,11 @@
     },
     {
       "name": "Manang",
+      "name_np": "मनाङ",
       "municipalities": [
         {
           "name": "Chame Rural Municipality",
+          "name_np": "चामे गाउँपालिका",
           "wards": [
             1,
             2,
@@ -532,6 +573,7 @@
         },
         {
           "name": "Nason Rural Municipality",
+          "name_np": "नासोँ गाउँपालिका",
           "wards": [
             1,
             2,
@@ -546,6 +588,7 @@
         },
         {
           "name": "NarpaBhumi Rural Municipality",
+          "name_np": "नार्पा भूमि गाउँपालिका",
           "wards": [
             1,
             2,
@@ -556,6 +599,7 @@
         },
         {
           "name": "Manang Ngisyang Rural Municipality",
+          "name_np": "मनाङ ङिस्याङ गाउँपालिका",
           "wards": [
             1,
             2,
@@ -572,9 +616,11 @@
     },
     {
       "name": "Mustang",
+      "name_np": "मुस्ताङ",
       "municipalities": [
         {
           "name": "Gharpajhong Rural Municipality",
+          "name_np": "घरपझोङ गाउँपालिका",
           "wards": [
             1,
             2,
@@ -585,6 +631,7 @@
         },
         {
           "name": "Thasang Rural Municipality",
+          "name_np": "थासाङ गाउँपालिका",
           "wards": [
             1,
             2,
@@ -595,6 +642,7 @@
         },
         {
           "name": "Barhagaun Muktichhetra Rural Municipality",
+          "name_np": "वारागुङ मुक्तिक्षेत्र गाउँपालिका",
           "wards": [
             1,
             2,
@@ -605,6 +653,7 @@
         },
         {
           "name": "Lomanthang Rural Municipality",
+          "name_np": "लोमन्थाङ गाउँपालिका",
           "wards": [
             1,
             2,
@@ -615,6 +664,7 @@
         },
         {
           "name": "Lo-Ghekar Damodarkunda Rural Municipality",
+          "name_np": "लो-घेकर दामोदरकुण्ड गाउँपालिका",
           "wards": [
             1,
             2,
@@ -627,9 +677,11 @@
     },
     {
       "name": "Myagdi",
+      "name_np": "म्याग्दी",
       "municipalities": [
         {
           "name": "Beni Municipality",
+          "name_np": "बेनी नगरपालिका",
           "wards": [
             1,
             2,
@@ -645,6 +697,7 @@
         },
         {
           "name": "Annapurna Rural Municipality",
+          "name_np": "अन्नपूर्ण गाउँपालिका",
           "wards": [
             1,
             2,
@@ -658,6 +711,7 @@
         },
         {
           "name": "Dhaulagiri Rural Municipality",
+          "name_np": "धवलागिरी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -670,6 +724,7 @@
         },
         {
           "name": "Mangala Rural Municipality",
+          "name_np": "मंगला गाउँपालिका",
           "wards": [
             1,
             2,
@@ -680,6 +735,7 @@
         },
         {
           "name": "Malika Rural Municipality",
+          "name_np": "मालिका गाउँपालिका",
           "wards": [
             1,
             2,
@@ -692,6 +748,7 @@
         },
         {
           "name": "Raghuganga Rural Municipality",
+          "name_np": "रघुगंगा गाउँपालिका",
           "wards": [
             1,
             2,
@@ -707,9 +764,11 @@
     },
     {
       "name": "Nawalpur",
+      "name_np": "नवलपुर",
       "municipalities": [
         {
           "name": "Kawasoti Municipality",
+          "name_np": "कावासोती नगरपालिका",
           "wards": [
             1,
             2,
@@ -732,6 +791,7 @@
         },
         {
           "name": "Gaindakot Municipality",
+          "name_np": "गैडाकोट नगरपालिका",
           "wards": [
             1,
             2,
@@ -755,6 +815,7 @@
         },
         {
           "name": "Devachuli Municipality",
+          "name_np": "देवचुली नगरपालिका",
           "wards": [
             1,
             2,
@@ -777,6 +838,7 @@
         },
         {
           "name": "Madhya Bindu Municipality",
+          "name_np": "मध्यविन्दु नगरपालिका",
           "wards": [
             1,
             2,
@@ -797,6 +859,7 @@
         },
         {
           "name": "Baudikali Rural Municipality",
+          "name_np": "बौदीकाली गाउँपालिका",
           "wards": [
             1,
             2,
@@ -808,6 +871,7 @@
         },
         {
           "name": "Bulingtar Rural Municipality",
+          "name_np": "बुलिङटार गाउँपालिका",
           "wards": [
             1,
             2,
@@ -819,6 +883,7 @@
         },
         {
           "name": "Binayi Tribeni Rural Municipality",
+          "name_np": "विनयी त्रिवेणी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -831,6 +896,7 @@
         },
         {
           "name": "Hupsekot Rural Municipality",
+          "name_np": "हुप्सेकोट गाउँपालिका",
           "wards": [
             1,
             2,
@@ -844,9 +910,11 @@
     },
     {
       "name": "Parwat",
+      "name_np": "पर्वत",
       "municipalities": [
         {
           "name": "Kushma Municipality",
+          "name_np": "कुश्मा नगरपालिका",
           "wards": [
             1,
             2,
@@ -866,6 +934,7 @@
         },
         {
           "name": "Phalewas Municipality",
+          "name_np": "फलेवास नगरपालिका",
           "wards": [
             1,
             2,
@@ -882,6 +951,7 @@
         },
         {
           "name": "Jaljala Rural Municipality",
+          "name_np": "जलजला गाउँपालिका",
           "wards": [
             1,
             2,
@@ -896,6 +966,7 @@
         },
         {
           "name": "Paiyun Rural Municipality",
+          "name_np": "पैयूं गाउँपालिका",
           "wards": [
             1,
             2,
@@ -908,6 +979,7 @@
         },
         {
           "name": "Mahashila Rural Municipality",
+          "name_np": "महाशिला गाउँपालिका",
           "wards": [
             1,
             2,
@@ -919,6 +991,7 @@
         },
         {
           "name": "Modi Rural Municipality",
+          "name_np": "मोदी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -932,6 +1005,7 @@
         },
         {
           "name": "Bihadi Rural Municipality",
+          "name_np": "विहादी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -945,9 +1019,11 @@
     },
     {
       "name": "Syangja",
+      "name_np": "स्याङ्जा",
       "municipalities": [
         {
           "name": "Galyang Municipality",
+          "name_np": "गल्याङ नगरपालिका",
           "wards": [
             1,
             2,
@@ -964,6 +1040,7 @@
         },
         {
           "name": "Chapakot Municipality",
+          "name_np": "चापाकोट नगरपालिका",
           "wards": [
             1,
             2,
@@ -979,6 +1056,7 @@
         },
         {
           "name": "Putalibazar Municipality",
+          "name_np": "पुतलीबजार नगरपालिका",
           "wards": [
             1,
             2,
@@ -998,6 +1076,7 @@
         },
         {
           "name": "Bheerkot Municipality",
+          "name_np": "भीरकोट नगरपालिका",
           "wards": [
             1,
             2,
@@ -1012,6 +1091,7 @@
         },
         {
           "name": "Waling Municipality",
+          "name_np": "वालिङ नगरपालिका",
           "wards": [
             1,
             2,
@@ -1031,6 +1111,7 @@
         },
         {
           "name": "Arjun Chaupari Rural Municipality",
+          "name_np": "अर्जुनचौपारी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1042,6 +1123,7 @@
         },
         {
           "name": "Aandhikhola Rural Municipality",
+          "name_np": "आँधिखोला गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1053,6 +1135,7 @@
         },
         {
           "name": "Kaligandaki Rural Municipality",
+          "name_np": "कालीगण्डकी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1065,6 +1148,7 @@
         },
         {
           "name": "Phedikhola Rural Municipality",
+          "name_np": "फेदीखोला गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1075,6 +1159,7 @@
         },
         {
           "name": "Harinas Rural Municipality",
+          "name_np": "हरिनास गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1087,6 +1172,7 @@
         },
         {
           "name": "Biruwa Rural Municipality",
+          "name_np": "बिरुवा गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1102,9 +1188,11 @@
     },
     {
       "name": "Tanahun",
+      "name_np": "तनहुँ",
       "municipalities": [
         {
           "name": "Bhanu Municipality",
+          "name_np": "भानु नगरपालिका",
           "wards": [
             1,
             2,
@@ -1123,6 +1211,7 @@
         },
         {
           "name": "Bhimad Municipality",
+          "name_np": "भिमाद नगरपालिका",
           "wards": [
             1,
             2,
@@ -1137,6 +1226,7 @@
         },
         {
           "name": "Byas Municipality",
+          "name_np": "व्यास नगरपालिका",
           "wards": [
             1,
             2,
@@ -1156,6 +1246,7 @@
         },
         {
           "name": "Suklagandaki Municipality",
+          "name_np": "शुक्लागण्डकी नगरपालिका",
           "wards": [
             1,
             2,
@@ -1173,6 +1264,7 @@
         },
         {
           "name": "AnbuKhaireni Rural Municipality",
+          "name_np": "आँबुखैरेनी गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1184,6 +1276,7 @@
         },
         {
           "name": "Devghat Rural Municipality",
+          "name_np": "देवघाट गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1194,6 +1287,7 @@
         },
         {
           "name": "Bandipur Rural Municipality",
+          "name_np": "वन्दिपुर गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1205,6 +1299,7 @@
         },
         {
           "name": "Rishing Rural Municipality",
+          "name_np": "ऋषिङ्ग गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1218,6 +1313,7 @@
         },
         {
           "name": "Ghiring Rural Municipality",
+          "name_np": "घिरिङ गाउँपालिका",
           "wards": [
             1,
             2,
@@ -1228,6 +1324,7 @@
         },
         {
           "name": "Myagde Rural Municipality",
+          "name_np": "म्याग्दे गाउँपालिका",
           "wards": [
             1,
             2,
